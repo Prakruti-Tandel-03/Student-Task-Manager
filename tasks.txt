@@ -1,0 +1,11 @@
+autocad build
+completed
+c++
+Pending
+c++ learning
+Pending
+learning the concepts
+completed
+building small projects
+Pending
+
